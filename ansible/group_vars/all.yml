@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/glebgaponov/devops-ci-app"
+app_tag: "eaf223fcbdca55966542e9c52373fc9b5d5b58c4"
+app_container_name: "devops-ci-app"
+app_host_port: 5001
+app_internal_port: 5000
